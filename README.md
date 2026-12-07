@@ -19,16 +19,22 @@ Atualmente, venho desenvolvendo projetos próprios e aprofundando meus conhecime
 - Cloud Computing
 - Produtos digitais
 
+## 📌 Projetos públicos
+
+- [KALASH ModVoice](https://github.com/u-k-c/kalash-modvoice): alterador de voz em tempo real para Windows (Python).
+- [Lava Car Kuster](https://github.com/u-k-c/LavaCar-whats-redirect): site de pedidos pelo WhatsApp, no ar em [lavacarkuster.com.br](https://lavacarkuster.com.br).
+- [UVVConsultas](https://github.com/u-k-c/UVVConsultas): agendamento de consultas em ASP.NET Core MVC.
+
 ## 🛠️ Tecnologias
 
 ### Front-end
 `HTML` `CSS` `JavaScript` `TypeScript` `React` `Next.js`
 
 ### Back-end
-`Node.js` `Python` `REST APIs` `Webhooks`
+`Node.js` `Python` `C#` `.NET` `ASP.NET Core` `REST APIs` `Webhooks`
 
 ### Banco de dados
-`PostgreSQL` `Supabase`
+`PostgreSQL` `Supabase` `SQL Server`
 
 ### Infraestrutura e Deploy
 `Docker` `Vercel` `Render` `GitHub`
